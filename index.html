@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One Button Tower</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+
+        <div id="ui-layer">
+            <div id="main-menu" class="screen">
+                <h1 class="title">ONE BUTTON<br>TOWER</h1>
+                <p class="instruction">Tap to drop blocks.</p>
+                <button id="btn-start">START</button>
+            </div>
+
+            <div id="game-ui" class="screen hidden pointer-events-none">
+                <div id="score">0</div>
+                <div id="rule-display" class="hidden">
+                    <div id="rule-name">SLIPPERY!</div>
+                    <div id="rule-desc">Blocks slide everywhere</div>
+                </div>
+            </div>
+
+            <div id="game-over" class="screen hidden">
+                <h2>GAME OVER</h2>
+                <p>Height: <span id="final-score">0</span></p>
+                <button id="btn-restart">TRY AGAIN</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/block.js"></script>
+    <script src="js/rules.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
